@@ -16,6 +16,17 @@
 > 
 > 📥 Download Template → [Download the Reusable Excel Template for Family Loan Reconciliation (Offline Version)](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)  
 
+## Questions, Feedback & Product Updates
+
+This tracker is designed to make long-running private fund movements easier to reconcile through a chronological transaction ledger, running principal balance, and transparent interest calculations. Questions and suggestions about the workflow are welcome.
+
+- **Questions & workflow fit:** [Ask about transaction direction, historical balance reconstruction, day-count basis, interest methods, or rate schedules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Ideas & improvements:** [Suggest usability improvements, additional reconciliation scenarios, or clearer balance and interest reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Report a technical problem:** [Open the family loan tracker issue form](https://github.com/HyVoid/family-loan-tracker-excel/issues/new?template=bug-report.yml).
+- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+For privacy, do not post real names, bank details, account numbers, transaction exports, loan agreements, personal addresses, or other identifiable financial information. Describe the issue using fictional dates and amounts, or a small synthetic example. The discussion and issue channels are public.
+
 ## Core Features: Pain Points vs. Tracking Solutions
 
 Instead of tracking cumulative transfers that fail to show the true financial position, this toolkit converts scattered bank records into a standardized loan amortization schedule.
