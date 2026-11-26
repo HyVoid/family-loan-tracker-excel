@@ -1,0 +1,44 @@
+name: "💡 Request a Loan Feature or New Personal/JV Finance Toolkit"
+description: "Need compounding options, multi-currency family transfers, or a new practical Excel tracker?"
+title: "[Request] "
+labels: ["enhancement", "product-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what private loan, co-investor, or personal finance tracking headache you want solved cleanly in Excel. Your feedback directly shapes updates at **Theseus Workshop**.
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "What are you requesting?"
+      options:
+        - "Add a feature to this Family Loan Tracker (e.g., Compounding frequency, Multi-currency, Early payoff fee)"
+        - "Adapt for a specific use case (e.g., Estate equalization, JV Partner Capital Account, Shareholder Loan)"
+        - "Build a brand-new plug-and-play Excel tracker for another finance headache"
+    validations:
+      required: true
+
+  - type: input
+    id: user_scenario
+    attributes:
+      label: "Your general scenario (no personal details)"
+      placeholder: "e.g., Tracking parent home down-payment loan, siblings co-owning a rental, estate settlement..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: "What calculation or fairness problem are you trying to solve?"
+      placeholder: "e.g., Handling repayments that pay accrued interest first before reducing principal..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Strict Privacy Check (Required)"
+      options:
+        - label: "I confirm this post contains NO real names, bank account numbers, real balances, addresses, or private family agreements."
+          required: true
