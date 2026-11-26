@@ -1,107 +1,51 @@
-name: "Workbook / Tool Issue"
-description: "Report a reproducible calculation, import, compatibility, browser-tool, or documentation problem."
-title: "[Bug]: "
+name: "🐞 Report a Calculation, #SPILL!, or Web Demo Bug"
+description: "Report a reproducible formula error, sorting issue, or web calculator display bug."
+title: "[Bug] "
+labels: ["bug"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Use this form for a technical problem that can be described or reproduced. For workflow questions or feature ideas, use the [Theseus Workshop Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions) instead.
-
-        Do not upload real names, bank details, account numbers, transaction exports, loan agreements, personal addresses, passwords, or identifiable financial information. Use fictional, synthetic, or anonymized examples.
-
   - type: dropdown
-    id: problem_area
+    id: platform
     attributes:
-      label: Which area is affected?
+      label: "Where did the issue occur?"
       options:
-        - "Transaction direction / cash-flow sign"
-        - "Chronological sorting / running principal balance"
-        - "Interest accrual / day-count basis"
-        - "Simple vs. compound interest method"
-        - "Historical / variable interest-rate schedule"
-        - "Principal vs. accrued-interest reconciliation"
-        - "Date handling / current balance"
-        - "Browser calculator behaviour"
-        - "Excel formula / calculation issue"
-        - "Compatibility / documentation"
-        - "Other"
-    validations:
-      required: true
-
-  - type: dropdown
-    id: environment
-    attributes:
-      label: Where did this happen?
-      options:
-        - "Microsoft Excel for Windows"
-        - "Microsoft Excel for Mac"
-        - "Excel for the web"
-        - "Free browser calculator"
-        - "Google Sheets preview"
-        - "Other / not sure"
+        - "Offline Excel Workbook (.xlsx) — Microsoft 365 / Excel 2024+"
+        - "Offline Excel Workbook (.xlsx) — Excel 2021 or Older"
+        - "Free Browser Web Demo (GitHub Pages)"
+        - "Google Sheets Preview"
     validations:
       required: true
 
   - type: input
-    id: version
+    id: affected_sheet
     attributes:
-      label: Excel version or browser-tool version
-      description: Optional. Include the Excel version/build if known, or the date you tested the browser tool.
-      placeholder: "Microsoft 365 desktop, Excel 2024, or browser tool tested on YYYY-MM-DD"
-    validations:
-      required: false
-
-  - type: textarea
-    id: summary
-    attributes:
-      label: What happened?
-      description: Describe the problem in plain language. Include the relevant transaction type, fictional transaction date, day-count basis, interest method, or worksheet if known.
-      placeholder: "When I enter... the workbook/tool..."
+      label: "Affected worksheet or error message"
+      placeholder: "e.g., 03_CalcEngine showing #SPILL! or #NAME?"
     validations:
       required: true
 
   - type: textarea
-    id: expected_result
+    id: description
     attributes:
-      label: What did you expect to happen?
-      placeholder: "I expected the result to..."
+      label: "Expected vs. actual result"
+      description: "Explain what result you expected versus what appeared."
     validations:
       required: true
 
   - type: textarea
-    id: actual_result
+    id: steps
     attributes:
-      label: What happened instead?
-      description: Include the displayed result, error message, or unexpected behaviour.
-      placeholder: "Instead, I see..."
-    validations:
-      required: true
-
-  - type: textarea
-    id: reproduction_steps
-    attributes:
-      label: Steps to reproduce
-      description: List the smallest sequence of actions that reproduces the issue. If it is intermittent, describe the conditions.
+      label: "Synthetic steps to reproduce (FAKE dates & amounts only)"
       placeholder: |
-        1. Open the workbook/tool...
-        2. Enter a synthetic sample value...
-        3. Review the affected output...
+        1. Set Day-Count Basis = 365, Rate = 4.0%
+        2. Add synthetic Advance: 2023-01-01, $10,000
+        3. Cell G2 shows...
     validations:
-      required: false
-
-  - type: textarea
-    id: safe_example
-    attributes:
-      label: Sanitized example or affected cell / field
-      description: Optional. Include worksheet/cell names, column names, or a small synthetic example. Do not paste real business data.
-      placeholder: "Sheet: ... | Cell/field: ... | Synthetic input: ..."
-    validations:
-      required: false
+      required: true
 
   - type: checkboxes
     id: privacy_check
     attributes:
-      label: Data safety confirmation
+      label: "Strict Privacy Confirmation (Required)"
       options:
-        - label: I have removed personal identifiers, confidential financial or project data, customer information, supplier information, passwords, API keys, and other sensitive details.
+        - label: "I have used fictional dates and amounts only—NO real names, bank exports, or identifiable personal data."
           required: true
