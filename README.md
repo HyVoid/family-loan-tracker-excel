@@ -1,132 +1,124 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
 # Family Loan & Fund Flow Reconciliation Toolkit: Running Balance & Interest Calculator Excel Template
-<img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/b1fcefc9-08d3-467c-b57f-d3ce84c85dc4" />
 
+<img width="1920" height="790" alt="Family Loan Tracker & Running Balance Interest Calculator Excel Preview" src="https://github.com/user-attachments/assets/b1fcefc9-08d3-467c-b57f-d3ce84c85dc4" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](#license)
-[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#access)
-[![Tool Type](https://img.shields.io/badge/Tool%20Type-Financial%20Reconciliation%20Spreadsheet-orange.svg)](#what-it-helps-track)
+![Platform](https://img.shields.io/badge/Platform-Free%20Web%20App%20%2B%20Excel%20.XLSX-2ea44f.svg)
+![Tool Type](https://img.shields.io/badge/Tool-Loan%20%26%20Interest%20Reconciliation-8b5cf6.svg)
+![Automation](https://img.shields.io/badge/Formulas-Auto--Sorting%20%7C%20No%20Macros-brightgreen.svg)
 
-**A comprehensive family loan tracker and fund flow reconciliation spreadsheet. Reconstruct years of two-way inter-family money transfers into a traceable running principal balance, automatically calculate accrued interest, and generate a transparent audit trail for personal financial agreements.**
-
-> **Try the free web-based calculator. For users requiring permanent financial records, offline audit trails, and repeated monthly account servicing, you can download the fully unlocked Excel template with a 30-day money-back guarantee.**
+> **Stop arguing over years of messy bank transfers, WhatsApp screenshots, and guesswork.**
 >
-> 🌐 Open in Browser → [Try the Free Inter-Family Loan Tracker Web App (Live Demo)](https://hyvoid.github.io/family-loan-tracker-excel/)
-> 
-> 📥 Download Template → [Download the Reusable Excel Template for Family Loan Reconciliation (Offline Version)](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)  
+> **Family Loan & Fund Flow Reconciliation Toolkit** is a plug-and-play **private loan tracker and interest calculator Excel template** paired with a **free browser demo**. Paste years of two-way transfers—even completely out of chronological order—to automatically sort every payment, rebuild the exact **daily running principal balance**, match **changing historical interest rates** (such as IRS AFR or custom family rates), and generate a fair, transparent **Principal vs. Accrued Interest** balance up to today.
 
-## Questions, Feedback & Product Updates
+### Try Free in Your Browser — Or Keep Your Private Records Offline Forever
 
-This tracker is designed to make long-running private fund movements easier to reconcile through a chronological transaction ledger, running principal balance, and transparent interest calculations. Questions and suggestions about the workflow are welcome.
+Test the reconciliation logic right now with synthetic numbers in your browser, inspect the layout in Google Sheets, or own the complete **100% offline Excel workbook** with a **one-time purchase** (no subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
 
-- **Questions & workflow fit:** [Ask about transaction direction, historical balance reconstruction, day-count basis, interest methods, or rate schedules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas & improvements:** [Suggest usability improvements, additional reconciliation scenarios, or clearer balance and interest reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Report a technical problem:** [Open the family loan tracker issue form](https://github.com/HyVoid/family-loan-tracker-excel/issues/new?template=bug-report.yml).
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+- 🌐 **[Launch the Free Inter-Family Loan Tracker Web App](https://hyvoid.github.io/family-loan-tracker-excel/)**
+  No signup. No installation. Test how two-way advances, partial repayments, and variable interest rates work right in your browser.
+- 📥 **[Get the Offline Excel Loan Reconciliation Template (.XLSX) — One-Time Purchase](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)**
+  Keep sensitive family, estate, or co-investor financial records **100% private on your own computer**, update ongoing monthly repayments in seconds, and generate clean audit trails. *30-day money-back guarantee.*
+- 👀 **[Inspect the 5-Tab Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1RSSBntal8NpCcZ7kQkvuOOjyZfdIQcxt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+  Preview every worksheet, parameter setup, and output summary before buying. *(Note: Google Sheets preview may display occasional `#NAME?` compatibility warnings that do not occur when opened in Microsoft Excel.)*
 
-For privacy, do not post real names, bank details, account numbers, transaction exports, loan agreements, personal addresses, or other identifiable financial information. Describe the issue using fictional dates and amounts, or a small synthetic example. The discussion and issue channels are public.
+> 💡 *Using family funds or co-investor capital to buy land or build a small townhouse project? Screen the property deal first with our **[Free ($0+) Real Estate Development Deal Screening Tool](https://github.com/HyVoid/real-estate-development-feasibility-excel)**, then track every partner or family contribution cleanly here.*
 
-## Core Features: Pain Points vs. Tracking Solutions
+---
 
-Instead of tracking cumulative transfers that fail to show the true financial position, this toolkit converts scattered bank records into a standardized loan amortization schedule.
+## Free Browser Demo vs. Full Offline Excel Workbook
 
-| Common Tracking Pain Point (The Problem) | How This Calculator Solves It (The Solution) |
+Personal and family finances are sensitive. Use the browser demo to test the calculation logic with sample numbers, then upgrade to the offline `.xlsx` file when you are ready to enter real records and maintain a permanent, private ledger:
+
+| Capability | Free Browser Demo | Full Offline Excel Workbook (.XLSX) |
+| :--- | :--- | :--- |
+| **Test Running Balance & Interest Logic** | Included (Instant) | Included (Copy-Paste CSV Ready) |
+| **100% Private Local Storage (No Cloud Upload)** | Browser Session Only | **Saved Privately on Your Own Device** |
+| **Auto-Sorting Out-of-Order Bank Transfers** | Quick Demo | **Full Dynamic Engine (`SORTBY` + `SCAN`)** |
+| **Historical Variable Rate Schedule (e.g., IRS AFR)** | Sample Setup | **Fully Editable Effective-Date Rate Table** |
+| **Permanent Monthly Repayment Servicing** | Session Only | **Append New Rows & Auto-Roll to `TODAY()`** |
+| **Shareable Audit Trail (Principal vs. Interest)** | Basic View | **Clean `04_Summary` & Full Chronological Audit Sheet** |
+| **Pricing & Guarantee** | 100% Free | **One-Time Payment (No SaaS) + 30-Day Money-Back Guarantee** |
+
+---
+
+## 6 Messy Family & Co-Investor Loan Problems Solved Automatically
+
+Whether you are tracking a parent-funded home down payment, reconciling an estate, or splitting informal funding between siblings on a real estate deal, this spreadsheet turns scattered records into clear, fair numbers:
+
+| Common Pain Point (Without This Tool) | Automated Reconciliation Solution (Inside the Workbook) |
 | :--- | :--- |
-| **Lost track of historical money lent vs. repaid** | Segregates historical cash advances from partial repayments across the entire transaction ledger. |
-| **Messy bank statements entered out of sequence** | Automatically reconstructs the **running principal balance** dynamically, regardless of data entry order. |
-| **Flat interest applied to changing balances** | Calculates **accrued interest** precisely over each outstanding period based on the exact daily balance. |
-| **Fluctuating historical inflation or market rates** | Applies customizable historical market-rate schedules, matching specific interest rates to their exact effective periods. |
-| **Unexplained lump-sum final balances** | Splits the current outstanding total into distinctly auditable columns: **Principal vs. Accrued Interest**. |
-| **Manually extending formulas for new payments** | Auto-extends the calculation date to "Today," rolling over the current total outstanding automatically. |
+| **Lost track of money lent vs. repaid** | **Standardized Cash Flow Directions:** Cleanly separates advances (outflows) from partial repayments (inflows) so you never flip a `+` or `-` sign by mistake. |
+| **Bank statements pasted out of order** | **Zero-Effort Auto-Sorting:** Paste raw dates from multiple bank CSVs in any order—the engine automatically sorts the entire timeline chronologically before calculating. |
+| **Unfair flat interest on changing balances** | **Exact Interval Interest Accrual:** Calculates interest day-by-day against the actual running balance between every single transfer—not on one end-of-year guess. |
+| **Interest rates changed over the years** | **Effective-Date Rate Matching:** Map changing market rates (like annual IRS AFR or custom agreed rates) to exact dates—each period automatically pulls its matching rate. |
+| **Hard-to-explain lump-sum payoff numbers** | **Transparent Principal vs. Interest Split:** Isolates remaining principal from accrued interest so every family member or co-investor can verify the math line by line. |
+| **Manually dragging formulas every month** | **Self-Extending to Today:** Add a new repayment at the bottom of the ledger and the dynamic-array engine automatically rolls accrued interest forward to `TODAY()`. |
 
-## Spreadsheet Preview
+---
 
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+## Why a Simple `SUM()` Starts Family Arguments (And How This Fixes It)
 
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1RSSBntal8NpCcZ7kQkvuOOjyZfdIQcxt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+Informal financial arrangements—like parents helping with a property down payment, or siblings co-funding a renovation—almost never start with bank software. Money moves back and forth for years across checking accounts, Venmo, and emails.
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+Eventually, everyone asks the hardest question:
+> **"What is actually owed today—and how much fair interest accrued while balances went up and down over the years?"**
 
-## Quick Start Tutorial: How to Reconstruct Your Financial Records
+A simple `=SUM()` tells you net principal, but it ignores **time**. Consider just four transfers:
+- **Jan 2020:** Advance `$20,000` -> Running balance: **`$20,000`**
+- **Sep 2020:** Advance `$10,000` -> Running balance: **`$30,000`**
+- **Jun 2021:** Repay `$8,000` -> Running balance: **`$22,000`**
+- **Mar 2022:** Repay `$5,000` -> Running balance: **`$17,000`** (accruing through `TODAY()`)
 
-Follow this workflow to transform disorganized financial history into a clean, auditable balance sheet. 
+Charging interest on the final `$17,000` undercounts the years when `$30,000` was outstanding; guessing a flat rate overcharges repayments already made. This workbook reconstructs every single interval automatically so the final settlement number is **mathematically fair, traceable, and drama-free**.
 
-**Step 1: Configure Loan & Interest Parameters**
-Define your financial baseline in the Parameters dashboard. Set the currency symbol, day-count basis (e.g., Actual/365), compounding interest method, and map out the historical market-rate schedule (e.g., matching the IRS Applicable Federal Rates or custom agreed rates).
+---
 
-**Step 2: Import Your Historical Transaction Ledger**
-Paste your raw financial data into the input table. The system requires only basic data points: Transaction ID, Date, Transfer Direction (Inflow/Outflow), Amount, and a brief Memo. You can directly copy-paste this from your bank export CSVs.
+## Quick Start: From Messy Bank Records to a Fair Settlement in 4 Steps
 
-**Step 3: Generate the Chronological Balance Schedule**
-Let the dynamic calculation engine process the data. It will automatically sort all records chronologically, standardize positive/negative cash flows, rebuild the daily running principal, and calculate the exact interest accrued between each payment period.
+No accounting degree required. Zero VBA macros. **Zero manual formula dragging.**
 
-**Step 4: Maintain Ongoing Repayment Records**
-As new payments are made, simply append them to the bottom of the ledger. The engine instantly recalculates the accrued interest and total outstanding balance up to the current date.
+1. **Set Your Agreement Rules (`01_Parameters`):** Choose your currency symbol, day-count basis (e.g., `365` or `360`), transfer direction labels, and enter your fixed or historical effective-date interest rate schedule.
+2. **Paste Your Raw Transfers (`02_Transactions`):** Copy-paste Transaction ID, Date, Direction (Advance/Repayment), Amount, and Memo straight from your bank exports—even if the dates are mixed up.
+3. **Let the Dynamic Engine Reconstruct the Timeline (`03_CalcEngine`):** The workbook automatically sorts every date, rebuilds the daily running principal, matches historical rates, and computes exact interest for every open interval through today.
+4. **Share the Clean Balance Breakdown (`04_Summary`):** Review **Net Outstanding Principal**, **Accrued Interest**, and **Current Total Outstanding** in one clear summary—then simply append future repayments whenever they happen.
 
-👉 **Ready to build a permanent record?** [Download the Excel Template](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation) to securely store your private financial data offline and reuse the calculation engine for ongoing monthly reconciliation.
+👉 **[Download the Offline Family Loan & Interest Reconciliation Excel Template (.XLSX) — One-Time Purchase with 30-Day Guarantee](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)**
 
-## Why I Built This Family Fund Reconciliation Tool
+---
 
-Long-running family financial arrangements (like parents funding a child's down payment, or siblings co-financing a property) often develop without the rigid structure of a formal loan servicing system.
+## Who This Toolkit Is Built For
 
-Money moves in both directions over the years. Records accumulate across bank statements, WhatsApp messages, and memory. Eventually, the hardest question isn't *“How much money moved?”* It is:
+Built for everyday people and small operators who need a **fair, transparent record** without paying for bloated bookkeeping software:
 
-**“What was the exact outstanding balance on any given historical date, and how much interest should have accrued against that specific balance?”**
+- **Parents & Adult Children ("Bank of Mom & Dad")**: Track home down-payment loans, tuition support, or family bridge loans with clear, fair terms that protect family relationships.
+- **Siblings, Friends & Real Estate Co-Investors (JV Partners)**: Track informal capital injections, repair advances, and partial distributions on a shared rental, flip, or land project.
+- **Estate Executors & Family Trustees**: Reconcile years of historical inter-family transfers and produce a clean, traceable balance schedule for probate or estate settlements.
+- **Small Business Owners & Family Offices**: Monitor informal owner draws, shareholder advances, and inter-entity cash movements without setting up an ERP.
+- **Private / Peer-to-Peer (P2P) Lenders**: Replace fragile homemade spreadsheets with an automated running-balance ledger that stays accurate as partial payments arrive.
 
-A simple `SUM()` of transfers in a basic spreadsheet cannot answer this. If records contain multiple cash advances followed by sporadic partial repayments, a basic total ignores the *time value of money* and the duration each dollar remained unpaid. 
+> **Honest Scope Note:** This toolkit provides transparent mathematical reconciliation and decision support. It does not replace a Certified Public Accountant (CPA), formal legal loan contracts, or official tax/estate legal advice.
 
-This toolkit productizes the financial reasoning behind complex accounting. It turns a decade of messy, mixed transactions into a strictly chronological, defensible calculation framework.
+---
 
-## Automated Spreadsheet vs. Manual Ledger Accounting
-
-| Manual Accounting Hurdles (Without Tool) | Automated Excel Reconciliation (With Tool) |
-| :--- | :--- |
-| **Disorganized Chronology:** Calculating running balances against out-of-order ledger entries causes compounding math errors. | **Automated Sorting:** The calculation engine reorders the full transaction history by date prior to applying interest formulas. |
-| **Inconsistent Cash Flow Signs:** Manually deciding if a transfer is a positive or negative adjustment leads to formula breaks. | **Standardized Cash Flows:** Transaction directions (Advances vs. Repayments) are parsed into a strict accounting movement convention. |
-| **Static Interest Errors:** Applying a single flat interest rate against a dynamic multi-year balance overcharges or undercharges interest. | **Dynamic Period Accrual:** Compound or simple interest is calculated specifically across each distinct historical outstanding period. |
-| **Rate Obscurity:** Using a single blended rate hides the reality of changing macroeconomic interest rates over a decade. | **Variable Rate Mapping:** Each transaction period is automatically matched via lookup to the user-defined effective market rate schedule. |
-| **Data Commingling:** Mixing principal and interest in one column makes the final debt number impossible to audit or explain to family. | **Data Segregation:** Principal balances, accrued interest limits, and total outstanding liabilities are calculated in isolated, transparent columns. |
-
-## Target Users & Specific Use Cases
-
-This spreadsheet is engineered for individuals managing long-term financial relationships where historical transactions must be reverse-engineered into a mathematically sound balance and interest schedule. 
-
-**Search & Match Your Persona:**
-* **Parents & Guardians:** Tracking the *"Bank of Mom & Dad"* cash advances, managing personal loan repayment templates for children with transparent interest terms.
-* **Executors & Estate Trustees:** Reconciling historical inter-family loans, documenting inherited debts, and generating audit trails for probate or family trust distributions.
-* **Family Office Managers:** Operating an inter-entity fund flow tracker to monitor informal capital injections and drawdowns across family-owned businesses.
-* **Siblings & Co-Investors:** Maintaining an informal joint-investment ledger to track who paid for what over years of shared property ownership or business ventures.
-* **Personal Finance DIYers:** Anyone needing a robust alternative to complex bookkeeping software (like QuickBooks) to settle long-term peer-to-peer (P2P) lending ledgers.
-
-*(Note: This toolkit provides decision-support calculations. It does not replace certified public accounting (CPA) services, formal legal loan documentation, or tax compliance advisory.)*
-
-## About the Architecture
-
-I build lightweight operational trackers and decision-support templates for environments that have too many moving parts for mental math, but lack the complexity to justify enterprise ERP software. 
-
-The core design philosophy is simple: **Information must be structured chronologically to make the next financial decision confidently.** 
-
-This toolkit rejects generic bookkeeping. It is a narrowly focused engine designed exclusively for reconstructing timelines, mapping variable interest rates, and proving the exact current outstanding position of private funds.
-
-## Technical Details
+## Technical Details & Formula Audit
 
 <details>
-<summary>For technical reviewers, Excel practitioners, and collaborators</summary>
+<summary><strong>Click to expand: 5-Sheet Architecture, 3 Reconciliation Traps, Dynamic-Array Formulas & Validation Rules</strong></summary>
 
-### Workbook Architecture
+### Workbook Architecture (5 Connected Worksheets)
 
-The workbook uses five sheets across four functional layers:
+| Sheet | Role | Input / Output |
+| :--- | :--- | :--- |
+| **`00_Instructions`** | Plain-English setup guide, version notes, and operating rules | Static guide |
+| **`01_Parameters`** | Currency, direction labels, day-count basis, interest method & effective-date rate table | User input |
+| **`02_Transactions`** | Two-way historical fund movement ledger (copy-paste ready) | User input + signed movement |
+| **`03_CalcEngine`** | Auto-sorting, running principal, rate lookup, interval days & interest engine | 100% dynamic-array formulas |
+| **`04_Summary`** | Current outstanding principal, accrued interest & total balance summary | Formula-driven executive view |
 
-| Sheet             | Role                                                                                                  | Input / Output                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| `00_Instructions` | System instructions, version information, and operating guidance                                      | Static                             |
-| `01_Parameters`   | Global assumptions, direction definitions, day-count basis, interest method, and market-rate schedule | Manual input                       |
-| `02_Transactions` | Historical two-way fund movement ledger                                                               | Manual input + dynamic calculation |
-| `03_CalcEngine`   | Chronological reconstruction, running principal, rate matching, day counts, and interest engine       | Formula-driven                     |
-| `04_Summary`      | Current outstanding balance and principal/interest breakdown                                          | Formula-driven                     |
-
-The core data flow is:
+Data flows strictly in one direction:
 
 ```text
 01_Parameters
@@ -136,191 +128,28 @@ The core data flow is:
       │       02_Transactions
       │              │
       │              ▼
-      └──────► 03_CalcEngine
+      └──────► 03_CalcEngine (Auto-Sort -> Running Principal -> Rate Match -> Period Interest)
                      │
                      ▼
-                 04_Summary
+                 04_Summary (Net Principal + Accrued Interest = Total Outstanding)
 ```
 
-The calculation engine performs four major operations:
+---
 
-1. Sort historical transactions chronologically.
-2. Convert each transaction into a standardized signed movement.
-3. Reconstruct the running principal and match the applicable market rate.
-4. Calculate period interest and accumulated outstanding interest.
+### Three Common Traps This Engine Eliminates
 
-The summary then extracts the latest principal and accrued-interest results to present the current outstanding position. The source architecture explicitly defines the transaction-to-engine-to-summary dependency chain.  
+1. **Treating cumulative net transfers as the full answer:** Subtracting repayments from advances yields net principal, but ignores how long higher balances remained unpaid. The engine uses `SCAN()` to rebuild the running principal after every event.
+2. **Applying one interest rate across multiple years:** Market rates (e.g., IRS AFR) change over time. The engine uses `XLOOKUP(..., -1)` against an ordered effective-date schedule so every period applies the rate active on that date.
+3. **Computing flat date-to-date interest across changing balances:** Instead of guessing one static timeframe, the engine computes exact elapsed days between consecutive transfers and automatically extends the final open balance to `TODAY()`.
 
-### Three Traps That Catch Even Experienced Financial Record Keepers
+---
 
-#### Trap 1 — Treating cumulative transfers as the whole answer
+### Core Dynamic-Array Formula Reference (Zero VBA / No Macros)
 
-**1. A decision was made:**
-Determine the amount currently outstanding by subtracting total repayments from total advances.
-
-**2. The unnoticed flaw:**
-This establishes the net principal but says nothing about how long different balances remained outstanding.
-
-**3. Why it changes the result:**
-Interest depends on both principal and elapsed time.
-
-**4. Why the reasoning is incomplete:**
-A $10,000 balance outstanding for several years is economically different from a $10,000 balance that appeared recently.
-
-**5. Corrected approach:**
-Reconstruct the running principal after every transaction and calculate each interval separately.
-
-**6. Corrected outcome:**
-The current result contains both the remaining principal and the accumulated interest attributable to the historical periods.
+> **Excel Version Note:** Because this engine uses modern dynamic-array functions (`LET`, `LAMBDA`, `SCAN`, `MAP`, `SORTBY`, `HSTACK`, `FILTER`, `XLOOKUP`) to deliver **zero-formula-dragging automation**, **Microsoft 365** (or Excel 2024+) is recommended for full native compatibility.
 
 <details>
-<summary>Formula logic</summary>
-
-```excel
-=SCAN(0, B2#, LAMBDA(prev_bal, curr_mvmt, prev_bal + curr_mvmt))
-```
-
-This creates a running principal balance from the standardized transaction movement vector.
-
-</details>
-
-#### Trap 2 — Applying one interest rate to the entire history
-
-**1. A decision was made:**
-Apply today's assumed market rate to the entire historical balance.
-
-**2. The unnoticed flaw:**
-The applicable rate may have changed during the historical period.
-
-**3. Why it changes the result:**
-Different periods can carry different annual rates.
-
-**4. Why the reasoning is incorrect:**
-A current rate does not automatically represent every historical period.
-
-**5. Corrected approach:**
-Maintain an effective-date rate schedule and match each transaction date against the applicable historical rate.
-
-**6. Corrected outcome:**
-Each period is calculated using the rate defined as effective at that point in the timeline.
-
-<details>
-<summary>Formula logic</summary>
-
-```excel
-=MAP(A2#, LAMBDA(d,
-    XLOOKUP(
-        d,
-        '01_Parameters'!$A$13:$A$20,
-        '01_Parameters'!$B$13:$B$20,
-        0,
-        -1
-    )
-))
-```
-
-The `-1` match mode retrieves the exact effective date or the next smaller effective date.
-
-</details>
-
-#### Trap 3 — Calculating interest without reconstructing the time intervals
-
-**1. A decision was made:**
-Calculate interest from one transaction date to a fixed settlement date.
-
-**2. The unnoticed flaw:**
-Subsequent transactions may have changed the outstanding principal during that period.
-
-**3. Why it changes the result:**
-Interest should reflect the balance applicable during each interval.
-
-**4. Why the reasoning is incorrect:**
-A single date-to-date calculation ignores changes in principal between transactions.
-
-**5. Corrected approach:**
-Calculate the number of days from each transaction to the next transaction, using today as the endpoint for the final open period.
-
-**6. Corrected outcome:**
-Interest follows the reconstructed historical balance rather than an assumed static amount.
-
-<details>
-<summary>Formula logic</summary>
-
-```excel
-=LET(
-    dates, A2#,
-    n, ROWS(dates),
-    MAP(SEQUENCE(n), LAMBDA(i,
-        IF(
-            i = n,
-            TODAY() - INDEX(dates, i),
-            INDEX(dates, i + 1) - INDEX(dates, i)
-        )
-    ))
-)
-```
-
-The final transaction continues accruing through the current date.
-
-</details>
-
-### Example Scenario
-
-Consider a simplified historical sequence:
-
-| Date       | Direction |  Amount |
-| ---------- | --------- | ------: |
-| 2020-01-15 | Advance   | $20,000 |
-| 2020-09-01 | Advance   | $10,000 |
-| 2021-06-15 | Repayment |  $8,000 |
-| 2022-03-01 | Repayment |  $5,000 |
-
-The standardized movement becomes:
-
-```text
-2020-01-15    +20,000
-2020-09-01    +10,000
-2021-06-15     -8,000
-2022-03-01     -5,000
-```
-
-The running principal therefore becomes:
-
-```text
-After 2020-01-15    $20,000
-After 2020-09-01    $30,000
-After 2021-06-15    $22,000
-After 2022-03-01    $17,000
-```
-
-The important analytical change is that interest is not calculated against $17,000 for the entire historical period.
-
-Instead, the engine recognizes different balance intervals:
-
-```text
-$20,000  →  until 2020-09-01
-$30,000  →  until 2021-06-15
-$22,000  →  until 2022-03-01
-$17,000  →  from 2022-03-01 → today
-```
-
-If the market-rate schedule changes between these dates, the rate applicable to each interval is determined from the effective-date table.
-
-The resulting output separates:
-
-```text
-Net Outstanding Principal
-+ Accrued Interest
-----------------------
-Current Total Outstanding
-```
-
-This makes the final number explainable: it can be traced back to the transaction sequence, balance intervals, rate assumptions, and elapsed days rather than being a manually entered settlement figure.
-
-### Formula Reference
-
-<details>
-<summary>Transaction Direction → Net Movement</summary>
+<summary>Transaction Direction -> Standardized Signed Movement</summary>
 
 ```excel
 =LET(
@@ -339,88 +168,44 @@ This makes the final number explainable: it can be traced back to the transactio
 )
 ```
 
-**Purpose:** Converts transaction directions into a standardized signed movement.
-
-**Logic:** The configured advance/outflow direction becomes positive; the configured repayment/inflow direction becomes negative.
-
 </details>
 
 <details>
-<summary>Chronological Transaction Sorting</summary>
+<summary>Chronological Auto-Sorting & Running Principal</summary>
 
 ```excel
+/* Chronological sorting regardless of input order */
 =LET(
     raw_dates, FILTER('02_Transactions'!B2:B10000, '02_Transactions'!A2:A10000<>""),
     raw_mvmt, FILTER('02_Transactions'!E2:E10000, '02_Transactions'!A2:A10000<>""),
-    SORTBY(
-        HSTACK(raw_dates, raw_mvmt),
-        raw_dates,
-        1
-    )
+    SORTBY(HSTACK(raw_dates, raw_mvmt), raw_dates, 1)
 )
-```
 
-**Purpose:** Ensures historical transactions are processed chronologically regardless of their original input order.
-
-</details>
-
-<details>
-<summary>Running Principal</summary>
-
-```excel
+/* Running principal balance */
 =SCAN(0, B2#, LAMBDA(prev_bal, curr_mvmt, prev_bal + curr_mvmt))
 ```
 
-**Purpose:** Builds the running principal balance from the standardized movement sequence.
-
 </details>
 
 <details>
-<summary>Historical Market Rate Matching</summary>
+<summary>Effective-Date Rate Matching, Interval Days & Accrued Interest</summary>
 
 ```excel
+/* Match applicable historical rate */
 =MAP(A2#, LAMBDA(d,
-    XLOOKUP(
-        d,
-        '01_Parameters'!$A$13:$A$20,
-        '01_Parameters'!$B$13:$B$20,
-        0,
-        -1
-    )
+    XLOOKUP(d, '01_Parameters'!$A$13:$A$20, '01_Parameters'!$B$13:$B$20, 0, -1)
 ))
-```
 
-**Purpose:** Matches each transaction date to the applicable effective market rate.
-
-**Important:** The effective-date table must be maintained as an ordered rate schedule.
-
-</details>
-
-<details>
-<summary>Period Days</summary>
-
-```excel
+/* Days elapsed per balance interval (extending final row to TODAY) */
 =LET(
     dates, A2#,
     n, ROWS(dates),
     MAP(SEQUENCE(n), LAMBDA(i,
-        IF(
-            i = n,
-            TODAY() - INDEX(dates, i),
-            INDEX(dates, i + 1) - INDEX(dates, i)
-        )
+        IF(i = n, TODAY() - INDEX(dates, i), INDEX(dates, i + 1) - INDEX(dates, i))
     ))
 )
-```
 
-**Purpose:** Determines the number of days represented by each calculation interval.
-
-</details>
-
-<details>
-<summary>Period Interest</summary>
-
-```excel
+/* Period interest & cumulative accrued interest */
 =LET(
     principals, C2#,
     rates, D2#,
@@ -428,105 +213,97 @@ This makes the final number explainable: it can be traced back to the transactio
     day_base, '01_Parameters'!$B$4,
     principals * rates * (days / day_base)
 )
-```
 
-**Purpose:** Calculates interest for each period using the reconstructed principal, matched rate, elapsed days, and configured day-count basis.
-
-</details>
-
-<details>
-<summary>Accrued Interest</summary>
-
-```excel
 =SCAN(0, F2#, LAMBDA(prev_int, curr_int, prev_int + curr_int))
 ```
 
-**Purpose:** Accumulates all historical period interest into the current accrued-interest balance.
+</details>
+
+---
+
+### Operational Validation & Troubleshooting Rules
+
+| Field / Area | Rule | Safeguard / Behavior |
+| :--- | :--- | :--- |
+| **Transaction ID & Date** | Valid unique ID and Excel date format | Ensures clean chronological sorting |
+| **Direction Label** | Must match `01_Parameters` Advance/Repayment labels | Exact match guarantees correct `+` / `-` sign |
+| **Amount** | Enter as positive absolute numbers | Prevents accidental double-negative sign flips |
+| **Effective-Date Rate Table** | Maintain in chronological ascending order | Required for accurate `XLOOKUP(..., -1)` matching |
+| **Day-Count Basis** | Standard `365` or `360` | Controls exact daily accrual rate |
+| **Dynamic Spill Area** | Keep formula output columns below clear | Prevents `#SPILL!` obstruction errors |
+| **Excel Calculation Mode** | Keep set to `Automatic` | Ensures `TODAY()` and new rows refresh instantly |
 
 </details>
 
-<details>
-<summary>Total Running Outstanding</summary>
+---
 
-```excel
-=C2# + G2#
-```
+## About Theseus Workshop
 
-**Purpose:** Combines running principal and accrued interest at each calculation point.
+I build **plug-and-play Excel decision toolkits** for practical financial and business problems that have too many moving parts for mental math—without forcing you to learn complex accounting software or pay monthly subscriptions.
 
-</details>
+Every workbook starts from one simple principle: **put messy numbers into a clean timeline so you can make the next decision with confidence.**
 
-### Validation Rules
+👉 **Explore all 25+ ready-to-use Excel templates:** [**Visit Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README_About&utm_content=family-fund-interest-reconciliation)
 
-| Field / Area              | Rule                                                                | Error Behavior                                                      |
-| ------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| Transaction ID            | Should identify each historical transaction uniquely                | Duplicate IDs require review                                        |
-| Date                      | Must contain a valid transaction date                               | Invalid or blank dates can prevent correct chronological processing |
-| Direction                 | Must match one of the configured direction definitions              | Unrecognized text can produce an incorrect movement                 |
-| Amount                    | Historical transaction amount should be a positive absolute value   | Negative source amounts can reverse the intended sign convention    |
-| Effective Date            | Must represent the beginning of a rate period                       | Incorrect dates can assign the wrong historical rate                |
-| Annual Rate               | Must be entered as an annual percentage                             | Incorrect formatting changes the interest calculation               |
-| Day-count basis           | Supported configuration is typically 360 or 365                     | Invalid configuration changes period interest                       |
-| Dynamic-array output area | Must remain unobstructed                                            | Blocking cells produce `#SPILL!`                                    |
-| Calculation mode          | Excel should remain in Automatic calculation mode                   | Manual mode can leave displayed results stale                       |
-| Direction labels          | Parameter definitions and transaction selections must match exactly | Mismatched text can reverse or zero-out movement                    |
+## More Ready-to-Use Business & Personal Decision Toolkits
 
-The source design specifically identifies dynamic-array spill conflicts, manual calculation mode, direction-label mismatches, and formatting problems as operational troubleshooting cases. 
+### Personal Finance, Cash Flow & Private Capital
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where are personal and business finances getting mixed up?
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each investor or family participant owed based on entry timing and current NAV?
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight, and when will liquidity dip next?
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — How do operating and financing choices flow through your integrated P&L, Balance Sheet, and Cash Flow?
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can you afford this month's hiring and marketing without burning through runway?
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will growth run out of cash before customer cohorts pay back?
 
-</details>
+### Real Estate, Property & Construction
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Free / $0+)* — At what maximum land price does a residential subdivision or townhouse build become a bankable investment?
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate rentals, fix-and-flips, BRRRR, Airbnbs, and builds with a 60-month cash-shortfall radar.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does a 5+ unit apartment acquisition still build equity after unit-by-unit rent roll rollovers and LTV/DSCR/Debt Yield loan caps?
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What bridge or fix-and-flip loan structure works under different borrower and collateral assumptions?
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and clients are actually profitable after real site costs?
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will a UK residential build hit target margin once trade rates, waste factors, and site logistics shift?
 
-## The Business Logic & Methodology
+### E-Commerce, Retail & Marketplace Profitability
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders actually make money after shipping, payment fees, and marketplace commissions?
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which inventory and ad commitments will trigger a cash crunch in the next 12 weeks?
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify store genuinely profitable once SKU COGS, bank charges, and shared OPEX are reconciled?
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Which products and keywords actually drove this week's Amazon performance changes?
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is true net SKU margin after real freight, duties, and retailer deductions?
 
-The model is built around a simple commercial principle: **a historical financial balance is a timeline, not just a total.**
+### Pricing, Manufacturing & Cost Allocation
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices preserve margin after freight, duties, payment terms, and FX?
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which SKUs are profitable after factory labor, utilities, overhead, and ingredients?
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should you quote at each quantity tier to stay competitive and profitable?
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough real demand changed to justify a price adjustment?
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared supplier invoices allocated fairly across entities and operating assets?
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much building margin is real versus distorted by corporate cost allocation?
 
-Several methods work together:
+### Logistics, Cross-Border Trade & Service Operations
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which cross-border trade flows remain profitable after currency shifts?
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings actually turn a profit across mixed currencies, fees, and container costs?
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and clients are profitable across customs and fleet operations?
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is a cafe or bakery truly profitable after recipe costs, labor, and daily operating expenses?
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings generate net profit and positive cash flow across currencies?
 
-* **Transaction normalization** converts different transaction directions into one consistent movement convention. This prevents the same financial event from being interpreted differently in different parts of the workbook.
-* **Running-balance reconstruction** shows how the outstanding principal changed after every transaction. This makes partial repayments and additional advances visible rather than burying them in a cumulative total.
-* **Period-based interest calculation** ties interest to the balance that actually existed during each period. The result is more traceable than applying one rate to one end-of-period balance.
-* **Effective-date rate matching** allows historical market-rate assumptions to change over time. A new rate can be introduced without rebuilding the historical transaction ledger.
-* **Principal-and-interest separation** makes the settlement figure explainable. The decision-maker can distinguish the amount of principal still outstanding from the interest accumulated under the selected assumptions.
+---
 
-The result is a practical reconciliation workflow: reconstruct the historical position first, apply the stated assumptions second, and present the current balance only after the underlying timeline has been established.
+## Questions, Feedback & Product Updates
 
-## Other Tools in This Series
+This repository supports **Family Loan & Fund Flow Reconciliation Toolkit**. Use the channels below to keep reproducible technical issues separate from usage questions and workflow ideas:
 
-Related lightweight business and financial decision-support tools are available across the project collection.
+- **Questions & workflow fit:** [Ask about transaction direction, day-count basis, or rate schedules in Community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest new reconciliation features or templates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow maintenance notes & new releases](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Report a technical bug:** [Open a bug report](https://github.com/HyVoid/family-loan-tracker-excel/issues/new?template=bug-report.yml) with your Excel version, affected sheet, and synthetic example steps.
 
-* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
-* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition still create equity value after renovation and operating assumptions? — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared costs being allocated fairly across entities or are some assets overburdened while others escape their true cost exposure? — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
-* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on their entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-* **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which operational commitments will create a cash problem in the next twelve weeks? — Connect Shopify sales bank transactions advertising spend and inventory purchasing into a unified cash flow decision framework.
-* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed in the business this period and which products or keywords drove the change? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are actually profitable after all manufacturing costs are allocated and which are destroying margin? — Allocate factory labor utilities overhead and material costs to every SKU for true unit manufacturing economics.
-* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies? — Reconstruct true order-level profitability by reconciling sales payouts shipping costs payment fees and marketplace commissions across multi-channel e-commerce operations.
-* **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after all ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are actually profitable after all costs, fees, and currency conversion? — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are actually profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated? — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become a bankable investment? — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier to stay competitive and profitable? — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-* **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for? — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions to expose SKU-level net margin.
-* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close? — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-* **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled? — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a trustworthy monthly P&L.
-* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
+### Privacy & Safe Examples
 
-See the GitHub profile and product collection for the broader toolkit series.
+For your privacy, **never post real family names, bank details, account numbers, CSV exports, loan contracts, addresses, or identifiable financial data** in public GitHub Issues or Discussions. Always use fictional dates and synthetic example amounts.
+
+For the free browser demo, do not enter sensitive personal financial records unless you have independently verified its current privacy and data-handling behavior—for real private records, use the **offline `.xlsx` workbook** saved locally on your own device.
 
 ## License
 
 This project is released under the **Apache License 2.0**.
 
-See the repository license file for the complete terms and conditions.
-
+See the repository `LICENSE` file for the complete terms and conditions.
