@@ -1,111 +1,124 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Kit de suivi des prêts familiaux et de rapprochement des flux de fonds : modèle Excel de solde courant et de calcul d'intérêts
+# Kit de rapprochement des prêts familiaux et des flux de fonds : modèle Excel de solde courant et de calcul des intérêts
+
+<img width="1920" height="790" alt="Family Loan Tracker & Running Balance Interest Calculator Excel Preview" src="https://github.com/user-attachments/assets/b1fcefc9-08d3-467c-b57f-d3ce84c85dc4" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](#license)
-[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#access)
-[![Tool Type](https://img.shields.io/badge/Tool%20Type-Financial%20Reconciliation%20Spreadsheet-orange.svg)](#what-it-helps-track)
+![Platform](https://img.shields.io/badge/Platform-Free%20Web%20App%20%2B%20Excel%20.XLSX-2ea44f.svg)
+![Tool Type](https://img.shields.io/badge/Tool-Loan%20%26%20Interest%20Reconciliation-8b5cf6.svg)
+![Automation](https://img.shields.io/badge/Formulas-Auto--Sorting%20%7C%20No%20Macros-brightgreen.svg)
 
-**Un classeur complet de suivi des prêts familiaux et de rapprochement des flux de fonds. Reconstruisez des années de transferts d'argent dans les deux sens entre membres d'une famille sous forme de solde de principal courant traçable, calculez automatiquement les intérêts courus et générez une piste d'audit transparente pour vos accords financiers privés.**
-
-> **Essayez le calculateur web gratuit. Pour les utilisateurs qui ont besoin d'un enregistrement financier permanent, de pistes d'audit hors ligne et d'un suivi de compte mensuel récurrent, vous pouvez télécharger le modèle Excel entièrement débloqué avec une garantie de remboursement de 30 jours.**
+> **Arrêtez de vous disputer pendant des années à propos de virements bancaires désordonnés, de captures d'écran WhatsApp et d'estimations à l'aveugle.**
 >
-> 🌐 Ouvrir dans le navigateur → [Essayez l'application web gratuite de suivi des prêts entre membres d'une famille (démo en ligne)](https://hyvoid.github.io/family-loan-tracker-excel/)
-> 
-> 📥 Télécharger le modèle → [Téléchargez le modèle Excel réutilisable pour le rapprochement des prêts familiaux (version hors ligne)](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)  
+> **Kit de rapprochement des prêts familiaux et des flux de fonds** est un **modèle Excel de suivi de prêts privés et de calcul des intérêts** prêt à l'emploi, associé à une **démo gratuite dans le navigateur**. Collez des années de virements dans les deux sens — même complètement dans le désordre chronologique — pour trier automatiquement chaque paiement, reconstruire le **solde quotidien courant du capital** exact, prendre en compte les **taux d'intérêt historiques variables** (tels que les taux AFR de l'IRS ou des taux familiaux personnalisés) et générer un solde équitable et transparent **Capital vs. Intérêts courus** à ce jour.
 
-## Fonctions principales : points de friction et solutions de suivi
+### Essayez gratuitement dans votre navigateur — ou gardez vos registres privés hors ligne pour toujours
 
-Au lieu de suivre des transferts cumulés qui ne révèlent pas la véritable situation financière, ce kit transforme des relevés bancaires dispersés en un tableau d'amortissement d'emprunt normalisé.
+Testez dès maintenant la logique de rapprochement avec des chiffres synthétiques dans votre navigateur, examinez la mise en page dans Google Sheets, ou devenez propriétaire du **classeur Excel 100% hors ligne** complet avec un **achat unique** (aucun abonnement, adossé à une **garantie de remboursement de 30 jours sans conditions**) :
 
-| Point de friction courant (le problème) | Comment ce calculateur le résout (la solution) |
+- 🌐 **[Lancez l'application web gratuite de suivi des prêts intra-familiaux](https://hyvoid.github.io/family-loan-tracker-excel/)**
+  Aucune inscription. Aucune installation. Testez directement dans votre navigateur le fonctionnement des avances dans les deux sens, des remboursements partiels et des taux d'intérêt variables.
+- 📥 **[Obtenez le modèle Excel hors ligne de rapprochement de prêts (.XLSX) — achat unique](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)**
+  Conservez les dossiers financiers sensibles de famille, de succession ou de co-investissement **100% privés sur votre propre ordinateur**, mettez à jour les remboursements mensuels en cours en quelques secondes et générez des pistes d'audit propres. *Garantie de remboursement de 30 jours.*
+- 👀 **[Examinez la mise en page à 5 onglets sur Google Sheets](https://docs.google.com/spreadsheets/d/1RSSBntal8NpCcZ7kQkvuOOjyZfdIQcxt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+  Prévisualisez chaque feuille de calcul, chaque configuration de paramètres et chaque résumé de sortie avant l'achat. *(Remarque : l'aperçu Google Sheets peut afficher occasionnellement des avertissements de compatibilité `#NAME?` qui n'apparaissent pas à l'ouverture dans Microsoft Excel.)*
+
+> 💡 *Vous utilisez des fonds familiaux ou du capital de co-investisseurs pour acheter un terrain ou construire un petit projet de maisons en bande ? Présélectionnez d'abord l'opération immobilière avec notre **[outil gratuit (0 $+) de présélection d'opérations de promotion immobilière](https://github.com/HyVoid/real-estate-development-feasibility-excel)**, puis suivez ici proprement chaque contribution de partenaire ou de membre de la famille.*
+
+---
+
+## Démo navigateur gratuite vs. classeur Excel hors ligne complet
+
+Les finances personnelles et familiales sont sensibles. Utilisez la démo navigateur pour tester la logique de calcul avec des chiffres d'exemple, puis passez au fichier `.xlsx` hors ligne lorsque vous êtes prêt à saisir des enregistrements réels et à tenir un registre permanent et privé :
+
+| Capacité | Démo navigateur gratuite | Classeur Excel hors ligne complet (.XLSX) |
+| :--- | :--- | :--- |
+| **Test de la logique de solde courant et d'intérêts** | Inclus (instantané) | Inclus (prêt pour copier-coller CSV) |
+| **Stockage local 100% privé (aucun envoi dans le cloud)** | Session navigateur uniquement | **Enregistré en privé sur votre propre appareil** |
+| **Tri automatique des virements bancaires hors ordre** | Démo rapide | **Moteur dynamique complet (`SORTBY` + `SCAN`)** |
+| **Grille de taux variables historiques (ex. IRS AFR)** | Configuration d'exemple | **Table de taux à dates d'effet entièrement modifiable** |
+| **Gestion permanente des remboursements mensuels** | Session uniquement | **Ajout de nouvelles lignes & report automatique à `TODAY()`** |
+| **Piste d'audit partageable (Capital vs. Intérêts)** | Vue basique | **`04_Summary` propre & feuille d'audit chronologique complète** |
+| **Tarification & garantie** | 100% gratuit | **Paiement unique (pas de SaaS) + garantie de remboursement de 30 jours** |
+
+---
+
+## 6 problèmes de prêts familiaux et entre co-investisseurs résolus automatiquement
+
+Que vous suiviez un apport immobilier financé par un parent, que vous régliez une succession ou que vous partagiez un financement informel entre frères et sœurs sur une opération immobilière, ce tableur transforme des enregistrements dispersés en chiffres clairs et équitables :
+
+| Point de friction courant (sans cet outil) | Solution de rapprochement automatisée (dans le classeur) |
 | :--- | :--- |
-| **Perte de suivi de l'historique des sommes prêtées et remboursées** | Sépare les avances de trésorerie historiques des remboursements partiels sur l'ensemble du grand livre des transactions. |
-| **Relevés bancaires saisis dans le désordre** | Reconstruit automatiquement le **solde de principal courant**, quel que soit l'ordre de saisie des données. |
-| **Intérêts forfaitaires appliqués à des soldes variables** | Calcule les **intérêts courus** avec précision sur chaque période en cours, à partir du solde quotidien exact. |
-| **Inflation historique ou taux de marché fluctuants** | Applique des grilles de taux de marché historiques personnalisables, en associant chaque taux d'intérêt à ses périodes d'effet exactes. |
-| **Soldes finaux en bloc non expliqués** | Répartit le total actuellement dû en colonnes distinctes et auditables : **Capital vs. Intérêts courus**. |
-| **Extension manuelle des formules pour de nouveaux paiements** | Prolonge automatiquement la date de calcul jusqu'à « Aujourd'hui », en reportant automatiquement le total actuellement dû. |
+| **Perte de suivi entre sommes prêtées et remboursées** | **Directions de flux de trésorerie normalisées :** sépare proprement les avances (sorties) des remboursements partiels (entrées), pour ne jamais inverser un signe `+` ou `-` par erreur. |
+| **Relevés bancaires collés dans le désordre** | **Tri automatique sans effort :** collez des dates brutes issues de plusieurs exports CSV bancaires dans n'importe quel ordre — le moteur trie automatiquement toute la chronologie par ordre chronologique avant de calculer. |
+| **Intérêts forfaitaires injustes sur des soldes variables** | **Calcul exact des intérêts par intervalle :** calcule les intérêts jour par jour sur le solde courant réel entre chaque virement — et non sur une estimation de fin d'année. |
+| **Taux d'intérêt modifiés au fil des années** | **Correspondance des taux par dates d'effet :** associez des taux de marché changeants (comme les taux AFR annuels de l'IRS ou des taux convenus personnalisés) à des dates exactes — chaque période tire automatiquement son taux correspondant. |
+| **Montants de règlement forfaitaires difficiles à expliquer** | **Ventilation transparente Capital vs. Intérêts :** isole le capital restant dû des intérêts courus afin que chaque membre de la famille ou co-investisseur puisse vérifier les calculs ligne par ligne. |
+| **Glissement manuel des formules chaque mois** | **Auto-extension jusqu'à aujourd'hui :** ajoutez un nouveau remboursement en bas du registre et le moteur à tableaux dynamiques reporte automatiquement les intérêts courus jusqu'à `TODAY()`. |
 
-## Démarrage rapide : comment reconstruire vos registres financiers
+---
 
-Suivez ce processus pour transformer un historique financier désordonné en un bilan propre et auditable. 
+## Pourquoi un simple `SUM()` déclenche des disputes familiales (et comment ce tableur y remédie)
 
-**Étape 1 : Configurez les paramètres d'emprunt et d'intérêt**
-Définissez votre base de référence financière dans le tableau de bord des paramètres. Réglez le symbole monétaire, la base de calcul des jours (par ex. Actual/365), la méthode de capitalisation des intérêts et cartographiez la grille historique des taux de marché (par ex. en correspondance avec les IRS Applicable Federal Rates ou avec des taux convenus personnalisés).
+Les arrangements financiers informels — des parents qui aident pour un apport immobilier, ou des frères et sœurs qui cofinancent une rénovation — ne commencent presque jamais avec un logiciel bancaire. L'argent circule dans les deux sens pendant des années entre comptes courants, Venmo et courriels.
 
-**Étape 2 : Importez votre grand livre historique de transactions**
-Collez vos données financières brutes dans le tableau de saisie. Le système n'exige que des données de base : identifiant de transaction, date, sens du transfert (entrée/sortie), montant et un court mémo. Vous pouvez copier-coller directement ces éléments depuis vos exports CSV bancaires.
+Finalement, tout le monde pose la question la plus difficile :
+> **« Combien est réellement dû aujourd'hui — et combien d'intérêts équitables se sont accumulés pendant que les soldes montaient et descendaient au fil des ans ? »**
 
-**Étape 3 : Générez le tableau de solde chronologique**
-Laissez le moteur de calcul dynamique traiter les données. Il triera automatiquement tous les enregistrements par ordre chronologique, harmonisera les flux de trésorerie positifs et négatifs, reconstruira le principal courant quotidien et calculera les intérêts exacts courus entre chaque période de remboursement.
+Un simple `=SUM()` indique le capital net, mais ignore le **temps**. Considérez seulement quatre virements :
+- **Janv. 2020 :** Avance `$20,000` -> Solde courant : **`$20,000`**
+- **Sept. 2020 :** Avance `$10,000` -> Solde courant : **`$30,000`**
+- **Juin 2021 :** Remboursement `$8,000` -> Solde courant : **`$22,000`**
+- **Mars 2022 :** Remboursement `$5,000` -> Solde courant : **`$17,000`** (en cours d'accumulation jusqu'à `TODAY()`)
 
-**Étape 4 : Tenez à jour les remboursements en cours**
-À mesure que de nouveaux paiements sont effectués, ajoutez-les simplement en bas du grand livre. Le moteur recalcule instantanément les intérêts courus et le solde total dû jusqu'à la date du jour.
+Facturer des intérêts sur les `$17,000` finaux sous-estime les années pendant lesquelles `$30,000` sont restés dus ; deviner un taux forfaitaire surfacture les remboursements déjà effectués. Ce classeur reconstruit automatiquement chaque intervalle afin que le chiffre de règlement final soit **mathématiquement équitable, traçable et sans drame**.
 
-👉 **Prêt à constituer un registre permanent ?** [Téléchargez le modèle Excel](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation) pour conserver vos données financières privées en sécurité hors ligne et réutiliser le moteur de calcul dans le cadre de votre rapprochement mensuel.
+---
 
-## Pourquoi j'ai créé cet outil de rapprochement des fonds familiaux
+## Démarrage rapide : de relevés bancaires désordonnés à un règlement équitable en 4 étapes
 
-Les arrangements financiers familiaux de longue durée (comme des parents qui financent l'apport de leur enfant, ou des frères et sœurs qui cofinancent un bien) se constituent souvent sans la structure rigide d'un système formel de gestion d'emprunt.
+Aucun diplôme de comptabilité requis. Zéro macro VBA. **Zéro glissement manuel de formules.**
 
-L'argent circule dans les deux sens au fil des années. Les traces s'accumulent dans les relevés bancaires, les messages WhatsApp et la mémoire. Au bout du compte, la question la plus difficile n'est pas *« Combien d'argent a circulé ? »* C'est :
+1. **Définissez les règles de votre accord (`01_Parameters`) :** choisissez votre symbole monétaire, la base de décompte des jours (ex. `365` ou `360`), les libellés de sens des virements, et saisissez votre grille de taux d'intérêt à dates d'effet, fixe ou historique.
+2. **Collez vos virements bruts (`02_Transactions`) :** copiez-collez l'identifiant de transaction, la date, le sens (Avance/Remboursement), le montant et le mémo directement depuis vos exports bancaires — même si les dates sont mélangées.
+3. **Laissez le moteur dynamique reconstruire la chronologie (`03_CalcEngine`) :** le classeur trie automatiquement chaque date, reconstruit le capital courant quotidien, fait correspondre les taux historiques et calcule les intérêts exacts pour chaque intervalle ouvert jusqu'à aujourd'hui.
+4. **Partagez la ventilation claire du solde (`04_Summary`) :** examinez le **Capital restant dû net**, les **Intérêts courus** et le **Total actuellement dû** dans un résumé clair — puis ajoutez simplement les remboursements futurs dès qu'ils surviennent.
 
-**« Quel était le solde dû exact à une date historique donnée, et combien d'intérêts auraient dû être courus sur ce solde précis ? »**
+👉 **[Téléchargez le modèle Excel hors ligne de rapprochement des prêts familiaux et des intérêts (.XLSX) — achat unique avec garantie de 30 jours](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)**
 
-Un simple `SUM()` des transferts dans un tableur de base ne peut pas y répondre. Si les enregistrements contiennent plusieurs avances de trésorerie suivies de remboursements partiels sporadiques, un total de base ignore la *valeur temporelle de l'argent* et la durée pendant laquelle chaque dollar est resté impayé. 
+---
 
-Ce kit industrialise le raisonnement financier qui sous-tend une comptabilité complexe. Il transforme une décennie de transactions désordonnées et mêlées en un cadre de calcul strictement chronologique et défendable.
+## À qui s'adresse ce kit
 
-## Tableur automatisé vs. comptabilité manuelle sur grand livre
+Conçu pour des particuliers et de petits opérateurs qui ont besoin d'un **enregistrement équitable et transparent** sans payer pour un logiciel comptable surchargé :
 
-| Obstacles de la comptabilité manuelle (sans outil) | Rapprochement Excel automatisé (avec l'outil) |
-| :--- | :--- |
-| **Chronologie désorganisée :** calculer des soldes courants à partir d'écritures de grand livre hors ordre provoque des erreurs de calcul composées. | **Tri automatisé :** le moteur de calcul réordonne l'intégralité de l'historique des transactions par date avant d'appliquer les formules d'intérêt. |
-| **Signes de flux de trésorerie incohérents :** décider manuellement si un transfert constitue un ajustement positif ou négatif entraîne des ruptures de formule. | **Flux de trésorerie normalisés :** les sens de transaction (avances vs. remboursements) sont analysés selon une convention de mouvement comptable stricte. |
-| **Erreurs d'intérêt statiques :** appliquer un taux d'intérêt unique et forfaitaire à un solde dynamique sur plusieurs années majore ou minore les intérêts. | **Comptabilisation par période :** les intérêts composés ou simples sont calculés précisément sur chaque période historique distincte. |
-| **Opacité des taux :** utiliser un taux unique moyen masque la réalité des taux d'intérêt macroéconomiques changeants sur une décennie. | **Affectation de taux variables :** chaque période de transaction est automatiquement rapprochée, par recherche, de la grille de taux de marché effectifs définie par l'utilisateur. |
-| **Mélange des données :** mélanger capital et intérêts dans une seule colonne rend le montant final de la dette impossible à auditer ou à expliquer à la famille. | **Séparation des données :** soldes de capital, plafonds d'intérêts courus et dettes totales sont calculés dans des colonnes isolées et transparentes. |
+- **Parents et enfants adultes (« banque de papa et maman »)** : suivez les prêts d'apport immobilier, le soutien aux études ou les prêts-relais familiaux avec des conditions claires et équitables qui protègent les relations familiales.
+- **Frères et sœurs, amis et co-investisseurs immobiliers (partenaires JV)** : suivez les injections de capital informelles, les avances pour réparations et les distributions partielles sur une location partagée, une revente ou un projet foncier.
+- **Exécuteurs testamentaires et fiduciaires familiaux** : rapprochez des années de virements historiques intra-familiaux et produisez une grille de soldes propre et traçable pour un règlement successoral ou de succession.
+- **Propriétaires de petites entreprises et family offices** : surveillez les prélèvements informels des dirigeants, les avances aux actionnaires et les mouvements de trésorerie entre entités sans mettre en place un ERP.
+- **Prêteurs privés / entre particuliers (P2P)** : remplacez des tableurs maison fragiles par un registre automatisé à solde courant qui reste exact à mesure que les paiements partiels arrivent.
 
-## Utilisateurs cibles et cas d'usage spécifiques
+> **Remarque honnête sur le périmètre :** ce kit fournit un rapprochement mathématique transparent et une aide à la décision. Il ne remplace ni un expert-comptable certifié (CPA), ni des contrats de prêt juridiques formels, ni des conseils fiscaux ou successoraux officiels.
 
-Ce tableur est conçu pour les personnes qui gèrent des relations financières de long terme, où les transactions historiques doivent être rétro-calculées en un solde et un échéancier d'intérêts mathématiquement solides. 
+---
 
-**Recherchez et identifiez votre profil :**
-* **Parents et tuteurs :** suivre les avances de trésorerie de la *« banque de papa et maman »*, gérer des modèles de remboursement de prêt personnel pour les enfants avec des conditions d'intérêt transparentes.
-* **Exécuteurs testamentaires et administrateurs de successions :** rapprocher les prêts historiques entre membres d'une famille, documenter les dettes héritées et générer des pistes d'audit pour les successions ou les distributions de trusts familiaux.
-* **Gestionnaires de family office :** exploiter un suivi des flux de fonds entre entités pour surveiller les apports et les retraits de capitaux informels au sein d'entreprises détenues par une famille.
-* **Frères et sœurs et co-investisseurs :** tenir un registre d'investissement conjoint informel pour suivre qui a payé quoi au fil des années de propriété partagée ou d'une activité entrepreneuriale commune.
-* **Particuliers qui gèrent eux-mêmes leurs finances :** toute personne ayant besoin d'une alternative robuste aux logiciels de comptabilité complexes (comme QuickBooks) pour apurer des registres de prêts entre particuliers (P2P) de long terme.
-
-*(Remarque : ce kit fournit des calculs d'aide à la décision. Il ne remplace ni un service d'expertise comptable certifiée (CPA), ni une documentation juridique formelle de prêt, ni un conseil en matière de conformité fiscale.)*
-
-## À propos de l'architecture
-
-Je conçois des outils de suivi opérationnel légers et des modèles d'aide à la décision pour des environnements qui ont trop de pièces mobiles pour être calculés de tête, mais pas assez de complexité pour justifier un logiciel ERP d'entreprise. 
-
-La philosophie de conception centrale est simple : **les informations doivent être structurées chronologiquement pour prendre la prochaine décision financière en toute confiance.** 
-
-Ce kit rejette la comptabilité générique. C'est un moteur étroitement ciblé, conçu exclusivement pour reconstruire des chronologies, cartographier des taux d'intérêt variables et démontrer la position exacte actuellement due sur des fonds privés.
-
-## Détails techniques
+## Détails techniques et audit des formules
 
 <details>
-<summary>Pour les réviseurs techniques, les praticiens d'Excel et les collaborateurs</summary>
+<summary><strong>Cliquez pour développer : architecture à 5 feuilles, 3 pièges de rapprochement, formules à tableaux dynamiques et règles de validation</strong></summary>
 
-### Architecture du classeur
+### Architecture du classeur (5 feuilles connectées)
 
-Le classeur utilise cinq feuilles réparties sur quatre couches fonctionnelles :
+| Feuille | Rôle | Entrée / Sortie |
+| :--- | :--- | :--- |
+| **`00_Instructions`** | Guide de configuration en langage clair, notes de version et règles d'utilisation | Guide statique |
+| **`01_Parameters`** | Monnaie, libellés de sens, base de décompte des jours, méthode d'intérêts & table de taux à dates d'effet | Saisie utilisateur |
+| **`02_Transactions`** | Registre historique des mouvements de fonds dans les deux sens (prêt pour copier-coller) | Saisie utilisateur + mouvement signé |
+| **`03_CalcEngine`** | Tri automatique, capital courant, recherche de taux, jours par intervalle & moteur d'intérêts | 100% formules à tableaux dynamiques |
+| **`04_Summary`** | Capital actuellement dû, intérêts courus & résumé du solde total | Vue de direction pilotée par formules |
 
-| Feuille             | Rôle                                                                                                  | Entrée / Sortie                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| `00_Instructions` | Instructions système, informations de version et mode d'emploi                                      | Statique                             |
-| `01_Parameters`   | Hypothèses globales, définitions des sens, base de calcul des jours, méthode d'intérêt et grille des taux de marché | Saisie manuelle                       |
-| `02_Transactions` | Grand livre historique des mouvements de fonds dans les deux sens                                                               | Saisie manuelle + calcul dynamique |
-| `03_CalcEngine`   | Reconstruction chronologique, principal courant, correspondance des taux, décompte des jours et moteur d'intérêts       | Piloté par formule                     |
-| `04_Summary`      | Solde actuellement dû et ventilation capital/intérêts                                          | Piloté par formule                     |
-
-Le flux de données principal est :
+Les données circulent strictement dans un seul sens :
 
 ```text
 01_Parameters
@@ -115,191 +128,28 @@ Le flux de données principal est :
       │       02_Transactions
       │              │
       │              ▼
-      └──────► 03_CalcEngine
+      └──────► 03_CalcEngine (Auto-Sort -> Running Principal -> Rate Match -> Period Interest)
                      │
                      ▼
-                 04_Summary
+                 04_Summary (Net Principal + Accrued Interest = Total Outstanding)
 ```
 
-Le moteur de calcul effectue quatre opérations principales :
+---
 
-1. Trier les transactions historiques par ordre chronologique.
-2. Convertir chaque transaction en un mouvement signé normalisé.
-3. Reconstruire le principal courant et faire correspondre le taux de marché applicable.
-4. Calculer les intérêts de période et les intérêts courus cumulés.
+### Trois pièges courants que ce moteur élimine
 
-Le résumé extrait ensuite les derniers résultats de capital et d'intérêts courus pour présenter la position actuellement due. L'architecture source définit explicitement la chaîne de dépendances transaction → moteur → résumé.  
+1. **Traiter les virements nets cumulés comme la réponse complète :** soustraire les remboursements des avances donne le capital net, mais ignore combien de temps des soldes plus élevés sont restés impayés. Le moteur utilise `SCAN()` pour reconstruire le capital courant après chaque événement.
+2. **Appliquer un seul taux d'intérêt sur plusieurs années :** les taux de marché (ex. IRS AFR) évoluent dans le temps. Le moteur utilise `XLOOKUP(..., -1)` contre une grille de dates d'effet ordonnée afin que chaque période applique le taux en vigueur à cette date.
+3. **Calculer des intérêts forfaitaires entre deux dates sur des soldes changeants :** au lieu de deviner une période statique unique, le moteur calcule les jours exacts écoulés entre virements consécutifs et étend automatiquement le dernier solde ouvert jusqu'à `TODAY()`.
 
-### Trois pièges qui piègent même les gestionnaires de registres financiers chevronnés
+---
 
-#### Piège 1 — Considérer les transferts cumulés comme la réponse complète
+### Référence des formules à tableaux dynamiques (zéro VBA / aucune macro)
 
-**1. Une décision a été prise :**
-Déterminer le montant actuellement dû en soustrayant le total des remboursements au total des avances.
-
-**2. Le défaut non remarqué :**
-Cela établit le capital net, mais ne dit rien sur la durée pendant laquelle différents soldes sont restés dus.
-
-**3. Pourquoi cela change le résultat :**
-Les intérêts dépendent à la fois du capital et du temps écoulé.
-
-**4. Pourquoi le raisonnement est incomplet :**
-Un solde de $10,000 dû pendant plusieurs années est économiquement différent d'un solde de $10,000 apparu récemment.
-
-**5. Approche corrigée :**
-Reconstruire le principal courant après chaque transaction et calculer chaque intervalle séparément.
-
-**6. Résultat corrigé :**
-Le résultat actuel contient à la fois le capital restant dû et les intérêts cumulés imputables aux périodes historiques.
+> **Note sur la version d'Excel :** comme ce moteur utilise des fonctions modernes à tableaux dynamiques (`LET`, `LAMBDA`, `SCAN`, `MAP`, `SORTBY`, `HSTACK`, `FILTER`, `XLOOKUP`) pour fournir une **automatisation sans aucun glissement de formule**, **Microsoft 365** (ou Excel 2024+) est recommandé pour une compatibilité native complète.
 
 <details>
-<summary>Logique de la formule</summary>
-
-```excel
-=SCAN(0, B2#, LAMBDA(prev_bal, curr_mvmt, prev_bal + curr_mvmt))
-```
-
-Ceci crée un solde de principal courant à partir du vecteur de mouvement de transaction normalisé.
-
-</details>
-
-#### Piège 2 — Appliquer un seul taux d'intérêt à tout l'historique
-
-**1. Une décision a été prise :**
-Appliquer le taux de marché supposé aujourd'hui à l'ensemble du solde historique.
-
-**2. Le défaut non remarqué :**
-Le taux applicable a pu changer au cours de la période historique.
-
-**3. Pourquoi cela change le résultat :**
-Différentes périodes peuvent porter des taux annuels différents.
-
-**4. Pourquoi le raisonnement est incorrect :**
-Un taux actuel ne représente pas automatiquement toutes les périodes historiques.
-
-**5. Approche corrigée :**
-Tenir une grille de taux avec dates d'effet et faire correspondre chaque date de transaction au taux historique applicable.
-
-**6. Résultat corrigé :**
-Chaque période est calculée avec le taux défini comme effectif à ce point de la chronologie.
-
-<details>
-<summary>Logique de la formule</summary>
-
-```excel
-=MAP(A2#, LAMBDA(d,
-    XLOOKUP(
-        d,
-        '01_Parameters'!$A$13:$A$20,
-        '01_Parameters'!$B$13:$B$20,
-        0,
-        -1
-    )
-))
-```
-
-Le mode de correspondance `-1` récupère la date d'effet exacte ou la date d'effet inférieure la plus proche.
-
-</details>
-
-#### Piège 3 — Calculer les intérêts sans reconstruire les intervalles de temps
-
-**1. Une décision a été prise :**
-Calculer les intérêts d'une date de transaction à une date de règlement fixe.
-
-**2. Le défaut non remarqué :**
-Des transactions ultérieures ont pu modifier le capital dû au cours de cette période.
-
-**3. Pourquoi cela change le résultat :**
-Les intérêts doivent refléter le solde applicable pendant chaque intervalle.
-
-**4. Pourquoi le raisonnement est incorrect :**
-Un calcul unique d'une date à l'autre ignore les variations du capital entre les transactions.
-
-**5. Approche corrigée :**
-Calculer le nombre de jours entre chaque transaction et la suivante, en utilisant la date du jour comme point d'arrivée pour la dernière période ouverte.
-
-**6. Résultat corrigé :**
-Les intérêts suivent le solde historique reconstruit plutôt qu'un montant statique supposé.
-
-<details>
-<summary>Logique de la formule</summary>
-
-```excel
-=LET(
-    dates, A2#,
-    n, ROWS(dates),
-    MAP(SEQUENCE(n), LAMBDA(i,
-        IF(
-            i = n,
-            TODAY() - INDEX(dates, i),
-            INDEX(dates, i + 1) - INDEX(dates, i)
-        )
-    ))
-)
-```
-
-La dernière transaction continue d'accumuler des intérêts jusqu'à la date du jour.
-
-</details>
-
-### Scénario d'exemple
-
-Considérons une séquence historique simplifiée :
-
-| Date       | Sens       |  Montant |
-| ---------- | --------- | ------: |
-| 2020-01-15 | Avance     | $20,000 |
-| 2020-09-01 | Avance     | $10,000 |
-| 2021-06-15 | Remboursement |  $8,000 |
-| 2022-03-01 | Remboursement |  $5,000 |
-
-Le mouvement normalisé devient :
-
-```text
-2020-01-15    +20,000
-2020-09-01    +10,000
-2021-06-15     -8,000
-2022-03-01     -5,000
-```
-
-Le principal courant devient donc :
-
-```text
-After 2020-01-15    $20,000
-After 2020-09-01    $30,000
-After 2021-06-15    $22,000
-After 2022-03-01    $17,000
-```
-
-Le changement analytique important est que les intérêts ne sont pas calculés sur $17,000 pour toute la période historique.
-
-Le moteur reconnaît plutôt différents intervalles de solde :
-
-```text
-$20,000  →  until 2020-09-01
-$30,000  →  until 2021-06-15
-$22,000  →  until 2022-03-01
-$17,000  →  from 2022-03-01 → today
-```
-
-Si la grille des taux de marché change entre ces dates, le taux applicable à chaque intervalle est déterminé à partir de la table des dates d'effet.
-
-La sortie obtenue distingue :
-
-```text
-Net Outstanding Principal
-+ Accrued Interest
-----------------------
-Current Total Outstanding
-```
-
-Cela rend le chiffre final explicable : il peut être reconstitué à partir de la séquence des transactions, des intervalles de solde, des hypothèses de taux et des jours écoulés, plutôt que d'être un montant de règlement saisi manuellement.
-
-### Référence des formules
-
-<details>
-<summary>Sens de transaction → mouvement net</summary>
+<summary>Sens de transaction -> mouvement signé normalisé</summary>
 
 ```excel
 =LET(
@@ -318,88 +168,44 @@ Cela rend le chiffre final explicable : il peut être reconstitué à partir de 
 )
 ```
 
-**Objet :** convertit les sens de transaction en un mouvement signé normalisé.
-
-**Logique :** le sens d'avance/sortie configuré devient positif ; le sens de remboursement/entrée configuré devient négatif.
-
 </details>
 
 <details>
-<summary>Tri chronologique des transactions</summary>
+<summary>Tri chronologique automatique & capital courant</summary>
 
 ```excel
+/* Chronological sorting regardless of input order */
 =LET(
     raw_dates, FILTER('02_Transactions'!B2:B10000, '02_Transactions'!A2:A10000<>""),
     raw_mvmt, FILTER('02_Transactions'!E2:E10000, '02_Transactions'!A2:A10000<>""),
-    SORTBY(
-        HSTACK(raw_dates, raw_mvmt),
-        raw_dates,
-        1
-    )
+    SORTBY(HSTACK(raw_dates, raw_mvmt), raw_dates, 1)
 )
-```
 
-**Objet :** garantit que les transactions historiques sont traitées par ordre chronologique, quel que soit leur ordre de saisie initial.
-
-</details>
-
-<details>
-<summary>Principal courant</summary>
-
-```excel
+/* Running principal balance */
 =SCAN(0, B2#, LAMBDA(prev_bal, curr_mvmt, prev_bal + curr_mvmt))
 ```
 
-**Objet :** construit le solde de principal courant à partir de la séquence de mouvements normalisée.
-
 </details>
 
 <details>
-<summary>Correspondance des taux de marché historiques</summary>
+<summary>Correspondance des taux par dates d'effet, jours par intervalle & intérêts courus</summary>
 
 ```excel
+/* Match applicable historical rate */
 =MAP(A2#, LAMBDA(d,
-    XLOOKUP(
-        d,
-        '01_Parameters'!$A$13:$A$20,
-        '01_Parameters'!$B$13:$B$20,
-        0,
-        -1
-    )
+    XLOOKUP(d, '01_Parameters'!$A$13:$A$20, '01_Parameters'!$B$13:$B$20, 0, -1)
 ))
-```
 
-**Objet :** associe chaque date de transaction au taux de marché effectif applicable.
-
-**Important :** la table des dates d'effet doit être tenue sous forme de grille de taux ordonnée.
-
-</details>
-
-<details>
-<summary>Jours par période</summary>
-
-```excel
+/* Days elapsed per balance interval (extending final row to TODAY) */
 =LET(
     dates, A2#,
     n, ROWS(dates),
     MAP(SEQUENCE(n), LAMBDA(i,
-        IF(
-            i = n,
-            TODAY() - INDEX(dates, i),
-            INDEX(dates, i + 1) - INDEX(dates, i)
-        )
+        IF(i = n, TODAY() - INDEX(dates, i), INDEX(dates, i + 1) - INDEX(dates, i))
     ))
 )
-```
 
-**Objet :** détermine le nombre de jours représenté par chaque intervalle de calcul.
-
-</details>
-
-<details>
-<summary>Intérêts de période</summary>
-
-```excel
+/* Period interest & cumulative accrued interest */
 =LET(
     principals, C2#,
     rates, D2#,
@@ -407,80 +213,97 @@ Cela rend le chiffre final explicable : il peut être reconstitué à partir de 
     day_base, '01_Parameters'!$B$4,
     principals * rates * (days / day_base)
 )
-```
 
-**Objet :** calcule les intérêts de chaque période à partir du capital reconstruit, du taux associé, des jours écoulés et de la base de calcul des jours configurée.
-
-</details>
-
-<details>
-<summary>Intérêts courus</summary>
-
-```excel
 =SCAN(0, F2#, LAMBDA(prev_int, curr_int, prev_int + curr_int))
 ```
 
-**Objet :** cumule tous les intérêts de période historiques dans le solde d'intérêts courus actuel.
+</details>
+
+---
+
+### Règles de validation opérationnelle et de dépannage
+
+| Champ / Zone | Règle | Sauvegarde / comportement |
+| :--- | :--- | :--- |
+| **Identifiant & date de transaction** | Identifiant unique valide et format de date Excel | Garantit un tri chronologique propre |
+| **Libellé de sens** | Doit correspondre aux libellés Avance/Remboursement de `01_Parameters` | La correspondance exacte garantit le signe `+` / `-` correct |
+| **Montant** | Saisir des nombres absolus positifs | Évite les inversions accidentelles de signe double négatif |
+| **Table de taux à dates d'effet** | Tenir dans l'ordre chronologique croissant | Requis pour une correspondance `XLOOKUP(..., -1)` exacte |
+| **Base de décompte des jours** | Standard `365` ou `360` | Contrôle le taux d'accumulation quotidien exact |
+| **Zone de débordement dynamique** | Garder les colonnes de sortie des formules dégagées en dessous | Évite les erreurs d'obstruction `#SPILL!` |
+| **Mode de calcul Excel** | Garder réglé sur `Automatic` | Garantit l'actualisation instantanée de `TODAY()` et des nouvelles lignes |
 
 </details>
 
-<details>
-<summary>Total dû courant</summary>
+---
 
-```excel
-=C2# + G2#
-```
+## À propos de Theseus Workshop
 
-**Objet :** combine le principal courant et les intérêts courus à chaque point de calcul.
+Je conçois des **kits de décision Excel prêts à l'emploi** pour des problèmes financiers et professionnels pratiques qui comportent trop de paramètres pour un calcul mental — sans vous obliger à apprendre un logiciel comptable complexe ni à payer des abonnements mensuels.
 
-</details>
+Chaque classeur part d'un principe simple : **mettre des chiffres désordonnés dans une chronologie propre afin de prendre la prochaine décision en toute confiance.**
 
-### Règles de validation
+👉 **Explorez plus de 25 modèles Excel prêts à l'emploi :** [**Visitez Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README_About&utm_content=family-fund-interest-reconciliation)
 
-| Champ / Zone              | Règle                                                                | Comportement en cas d'erreur                                                      |
-| ------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| Identifiant de transaction | Doit identifier de manière unique chaque transaction historique                | Les identifiants en double exigent une vérification                                        |
-| Date                      | Doit contenir une date de transaction valide                               | Des dates invalides ou vides peuvent empêcher un traitement chronologique correct |
-| Sens                 | Doit correspondre à l'une des définitions de sens configurées              | Un texte non reconnu peut produire un mouvement incorrect                 |
-| Montant                    | Le montant de la transaction historique doit être une valeur absolue positive   | Des montants sources négatifs peuvent inverser la convention de signe prévue    |
-| Date d'effet            | Doit représenter le début d'une période de taux                       | Des dates incorrectes peuvent appliquer le mauvais taux historique                |
-| Taux annuel               | Doit être saisi sous forme de pourcentage annuel                             | Un formatage incorrect modifie le calcul des intérêts               |
-| Base de calcul des jours           | La configuration prise en charge est généralement 360 ou 365                     | Une configuration invalide modifie les intérêts de période                       |
-| Zone de sortie en tableau dynamique | Doit rester dégagée                                            | Les cellules bloquées produisent `#SPILL!`                                    |
-| Mode de calcul          | Excel doit rester en mode de calcul automatique                   | Le mode manuel peut laisser des résultats affichés obsolètes                       |
-| Libellés de sens          | Les définitions de paramètres et les sélections de transactions doivent correspondre exactement | Un texte non concordant peut inverser ou annuler le mouvement                    |
+## Plus de kits de décision professionnels et personnels prêts à l'emploi
 
-La conception source identifie expressément les conflits de débordement des tableaux dynamiques, le mode de calcul manuel, les discordances de libellés de sens et les problèmes de mise en forme comme cas de dépannage opérationnel. 
+### Finances personnelles, trésorerie et capital privé
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Où les finances personnelles et professionnelles se mélangent-elles ?
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Combien revient à chaque investisseur ou participant familial selon la date d'entrée et la valeur liquidative actuelle ?
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Pourquoi la trésorerie est-elle toujours tendue, et quand la liquidité baissera-t-elle la prochaine fois ?
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Comment les choix opérationnels et de financement se répercutent-ils sur votre compte de résultat, votre bilan et votre flux de trésorerie intégrés ?
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Pouvez-vous financer les recrutements et le marketing de ce mois sans épuiser vos réserves ?
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — La croissance manquera-t-elle de trésorerie avant que les premières cohortes de clients ne remboursent ?
 
-</details>
+### Immobilier, biens et construction
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Gratuit / 0 $+)* — À quel prix maximum du terrain un lotissement résidentiel ou une construction de maisons en bande devient-il un investissement finançable ?
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Évaluez locations, achats-reventes avec travaux, BRRRR, Airbnbs et constructions avec un radar de déficit de trésorerie sur 60 mois.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Une acquisition d'immeuble de 5 logements et plus crée-t-elle encore de la valeur après le renouvellement des baux logement par logement et les plafonds de prêt LTV/DSCR/Debt Yield ?
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Quelle structure de prêt relais ou de prêt pour achat-revente avec travaux fonctionne sous différentes hypothèses d'emprunteur et de garantie ?
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Quels projets et clients d'entrepreneurs sont réellement rentables après les coûts réels de chantier ?
+- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Une construction résidentielle au Royaume-Uni atteindra-t-elle sa marge cible une fois les tarifs d'artisans, les facteurs de gaspillage et la logistique de chantier modifiés ?
 
-## Logique métier et méthodologie
+### E-commerce, distribution et rentabilité des places de marché
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Quelles commandes gagnent réellement de l'argent après l'expédition, les frais de paiement et les commissions des places de marché ?
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Quels engagements d'inventaire et publicitaires déclencheront une crise de trésorerie dans les 12 prochaines semaines ?
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Chaque boutique Shopify est-elle réellement rentable une fois le COGS par SKU, les frais bancaires et les frais généraux partagés rapprochés ?
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Quels produits et mots-clés ont réellement motivé les variations de performance Amazon de cette semaine ?
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Quelle est la marge nette réelle par SKU après le fret réel, les droits de douane et les retenues des distributeurs ?
 
-Le modèle repose sur un principe commercial simple : **un solde financier historique est une chronologie, pas seulement un total.**
+### Tarification, fabrication et allocation des coûts
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Quels prix de gros préservent la marge après le fret, les droits de douane, les conditions de paiement et le change ?
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Quels SKUs sont rentables après la main-d'œuvre d'usine, les services, les frais généraux et les ingrédients ?
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Que devez-vous chiffrer à chaque palier de quantité pour rester compétitif et rentable ?
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — La demande réelle a-t-elle suffisamment changé pour justifier un ajustement de prix ?
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Les factures fournisseurs partagées sont-elles réparties équitablement entre entités et actifs d'exploitation ?
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Quelle part de la marge du bâtiment est réelle et quelle part est déformée par l'allocation des coûts du groupe ?
 
-Plusieurs méthodes se combinent :
+### Logistique, commerce transfrontalier et opérations de services
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Quels flux commerciaux transfrontaliers restent rentables après les variations de devises ?
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Quelles réservations de fret sont réellement bénéficiaires entre devises mixtes, frais et coûts de conteneurs ?
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Quels conteneurs et clients sont rentables entre les opérations de douane et de flotte ?
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Un café ou une boulangerie est-il réellement rentable après les coûts des recettes, la main-d'œuvre et les dépenses d'exploitation quotidiennes ?
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Quelles réservations de circuits génèrent un bénéfice net et une trésorerie positive entre plusieurs devises ?
 
-* **Normalisation des transactions** convertit différents sens de transaction en une convention de mouvement unique et cohérente. Cela évite qu'un même événement financier soit interprété différemment dans les différentes parties du classeur.
-* **Reconstruction du solde courant** montre comment le capital dû a évolué après chaque transaction. Cela rend visibles les remboursements partiels et les avances complémentaires, au lieu de les noyer dans un total cumulé.
-* **Calcul des intérêts par période** rattache les intérêts au solde qui existait effectivement pendant chaque période. Le résultat est plus traçable que l'application d'un seul taux à un seul solde de fin de période.
-* **Correspondance des taux par date d'effet** permet de faire évoluer les hypothèses de taux de marché au fil du temps. Un nouveau taux peut être introduit sans avoir à reconstruire le grand livre historique des transactions.
-* **Séparation du capital et des intérêts** rend le montant de règlement explicable. Le décideur peut distinguer le montant de capital restant dû des intérêts cumulés selon les hypothèses retenues.
+---
 
-Le résultat est un processus de rapprochement pragmatique : reconstruire d'abord la position historique, appliquer ensuite les hypothèses énoncées, et ne présenter le solde actuel qu'une fois la chronologie sous-jacente établie.
+## Questions, retours et mises à jour du produit
 
-## Autres outils de cette série
+Ce dépôt prend en charge le **Kit de rapprochement des prêts familiaux et des flux de fonds**. Utilisez les canaux ci-dessous pour séparer les problèmes techniques reproductibles des questions d'utilisation et des idées de flux de travail :
 
-Des outils légers d'aide à la décision commerciale et financière sont disponibles au sein du projet.
+- **Questions et adéquation au flux de travail :** [Posez vos questions sur le sens des transactions, la base de décompte des jours ou les grilles de taux dans la Q&A communautaire](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Idées et améliorations :** [Suggérez de nouvelles fonctionnalités de rapprochement ou de nouveaux modèles](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Mises à jour du produit :** [Suivez les notes de maintenance et les nouvelles versions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Signaler un bug technique :** [Ouvrez un rapport de bug](https://github.com/HyVoid/family-loan-tracker-excel/issues/new?template=bug-report.yml) avec votre version d'Excel, la feuille concernée et des étapes d'exemple synthétiques.
 
-* **Kits de décision d'entreprise** — cadres réutilisables fondés sur Excel pour les questions opérationnelles et financières récurrentes.
-* **Outils de planification financière et de rapprochement** — modèles ciblés qui transforment des enregistrements bruts en informations financières prêtes à la décision.
-* **Kits de construction et d'exploitation** — classeurs pratiques pour l'estimation, le calcul des coûts, la planification et le contrôle opérationnel.
+### Confidentialité et exemples sûrs
 
-Consultez le profil GitHub et la collection de produits pour découvrir l'ensemble de la série d'outils.
+Pour préserver votre vie privée, **ne publiez jamais de vrais noms de famille, coordonnées bancaires, numéros de compte, exports CSV, contrats de prêt, adresses ou données financières identifiables** dans les Issues ou Discussions publiques de GitHub. Utilisez toujours des dates fictives et des montants d'exemple synthétiques.
+
+Pour la démo navigateur gratuite, ne saisissez pas de données financières personnelles sensibles sans avoir vérifié indépendamment son comportement actuel en matière de confidentialité et de traitement des données — pour de vrais registres privés, utilisez le **classeur `.xlsx` hors ligne** enregistré localement sur votre propre appareil.
 
 ## Licence
 
-Ce projet est publié sous **Apache License 2.0**.
+Ce projet est publié sous la licence **Apache License 2.0**.
 
-Consultez le fichier de licence du dépôt pour connaître les conditions générales complètes.
-
+Consultez le fichier `LICENSE` du dépôt pour connaître les conditions complètes.
