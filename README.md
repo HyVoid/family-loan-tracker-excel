@@ -13,14 +13,12 @@
 
 ### Try Free in Your Browser — Or Keep Your Private Records Offline Forever
 
-Test the reconciliation logic right now with synthetic numbers in your browser, inspect the layout in Google Sheets, or own the complete **100% offline Excel workbook** with a **one-time purchase** (no subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
+Test the reconciliation logic right now with synthetic numbers in your browser, or own the complete **100% offline Excel workbook** with a **one-time purchase** (no subscriptions, backed by a **30-day, no-questions-asked money-back guarantee**):
 
 - 🌐 **[Launch the Free Inter-Family Loan Tracker Web App](https://hyvoid.github.io/family-loan-tracker-excel/)**
   No signup. No installation. Test how two-way advances, partial repayments, and variable interest rates work right in your browser.
 - 📥 **[Get the Offline Excel Loan Reconciliation Template (.XLSX) — One-Time Purchase](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)**
   Keep sensitive family, estate, or co-investor financial records **100% private on your own computer**, update ongoing monthly repayments in seconds, and generate clean audit trails. *30-day money-back guarantee.*
-- 👀 **[Inspect the 5-Tab Spreadsheet Layout on Google Sheets](https://docs.google.com/spreadsheets/d/1RSSBntal8NpCcZ7kQkvuOOjyZfdIQcxt/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-  Preview every worksheet, parameter setup, and output summary before buying. *(Note: Google Sheets preview may display occasional `#NAME?` compatibility warnings that do not occur when opened in Microsoft Excel.)*
 
 > 💡 *Using family funds or co-investor capital to buy land or build a small townhouse project? Screen the property deal first with our **[Free ($0+) Real Estate Development Deal Screening Tool](https://github.com/HyVoid/real-estate-development-feasibility-excel)**, then track every partner or family contribution cleanly here.*
 
