@@ -300,7 +300,7 @@ If your family loan or co-investor capital connects to broader personal cash flo
 - **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Track what each family participant or co-investor is owed when capital enters or exits a shared pool at different times based on NAV.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast upcoming cash tightness so you can plan when loan advances or repayments are sustainable.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** *(Free / $0+)* — Screen land or small residential build deals before committing family or co-investor capital.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Evaluate shared rentals, fix-and-flips, BRRRR deals, or short-term rentals funded with family or partner loans.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Evaluate shared rentals, fix-and-flips, BRRRR deals, or short-term rentals funded with family or partner loans.
 
 ---
 
