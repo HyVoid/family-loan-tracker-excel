@@ -11,8 +11,8 @@
 
 Paste historical advances and partial repayments—even completely out of chronological order—to automatically sort every transfer, reconstruct the exact **daily running principal balance**, match **changing historical interest rates** (such as annual IRS AFR or custom agreed family rates), and separate **Net Outstanding Principal** from **Accrued Interest** up to today—with zero VBA macros and zero manual formula dragging.
 
-- **Try the workflow:** [Open the Interactive Browser Trial](https://hyvoid.github.io/family-loan-tracker-excel/) — Explore a representative reconciliation workflow with sample numbers in your browser. This trial demonstrates how two-way transfers and variable rates affect the balance; it does not include the full dynamic-array engine, local file storage, or ongoing ledger servicing of the Excel workbook.
-- **Use the full offline workbook:** [Get the Full Offline Excel Workbook (.XLSX)](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation) — Keep real family, estate, or co-investor records 100% private on your own computer with full copy-paste CSV support and automatic roll-forward to `TODAY()`. *(One-time purchase, no subscription, backed by a 30-day money-back guarantee.)*
+- **Try the workflow:** [Open the Interactive Browser Trial](https://hyvoid.github.io/family-loan-tracker-excel/). Explore a representative reconciliation workflow with sample numbers in your browser. This trial demonstrates how two-way transfers and variable rates affect the balance; it does not include the full dynamic-array engine, local file storage, or ongoing ledger servicing of the Excel workbook.
+- **Use the full offline workbook:** [Get the Full Offline Excel Workbook (.XLSX)](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation). Keep real family, estate, or co-investor records 100% private on your own computer with full copy-paste CSV support and automatic roll-forward to `TODAY()`. *(One-time purchase, no subscription, backed by a 30-day money-back guarantee.)*
 
 ---
 
@@ -285,12 +285,13 @@ _Privacy reminder: Share anonymized or synthetic sample data only. Never post re
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README_About&utm_content=family-fund-interest-reconciliation)
+- **Get this workbook:** [View Family Loan & Interest Tracker in the Workshop](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -312,14 +313,19 @@ The separately purchased **Full Offline Excel Workbook (`.xlsx`)** obtained via 
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Family Loan & Interest Tracker in the Workshop](https://theseusworkshop.com/l/auauhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=family-fund-interest-reconciliation) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your loan reconciliation and financial tracking clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
